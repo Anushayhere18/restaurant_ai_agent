@@ -1,15 +1,16 @@
+
 # 🍽️ Saffron Courtyard – AI Restaurant Assistant
 
 An intelligent AI-powered restaurant assistant built using **Python, Pydantic AI, Google Gemini, and Streamlit**.
 
-The assistant helps customers interact with Saffron Courtyard through a conversational interface. It can answer restaurant-related questions, process food orders, manage table reservations, and register customer complaints.
+Saffron Courtyard provides customers with an interactive conversational experience to explore the restaurant menu, place food orders, make table reservations, and register complaints through an AI-powered assistant.
 
-## ✨ Features
+## ✨ Key Features
 
 ### 1. Restaurant Information
 - Provides restaurant details and opening hours.
-- Answers questions about restaurant policies.
-- Displays menu items, categories, and prices.
+- Answers restaurant-related questions.
+- Displays menu categories, food items, and prices.
 - Uses a restaurant knowledge base for accurate responses.
 
 ### 2. Food Order Management
@@ -24,7 +25,7 @@ The assistant helps customers interact with Saffron Courtyard through a conversa
 ### 3. Table Reservation Management
 - Collects customer name and email.
 - Collects reservation date and time.
-- Collects the number of guests.
+- Collects number of guests.
 - Validates reservation details.
 - Checks table availability.
 - Prevents overlapping reservations.
@@ -37,14 +38,35 @@ The assistant helps customers interact with Saffron Courtyard through a conversa
 - Verifies order IDs against saved orders.
 - Collects complaint descriptions.
 - Generates a unique complaint ID.
-- Saves complaints with a Pending Review status.
-- Provides the expected manager review period.
+- Saves complaints with Pending Review status.
+- Provides complaint review information.
 
-### 5. Interactive Chat Interface
-- Built with Streamlit.
-- Conversational AI experience.
+### 5. Interactive AI Assistant
+- Conversational AI interface.
 - Maintains chat history during the session.
-- Provides real-time AI-generated responses.
+- Handles restaurant-related customer queries.
+- Provides food recommendations.
+- Supports order, reservation, and complaint workflows.
+
+## 🖥️ Application Screenshots
+
+### Home Page
+![Home Page](screenshots/01_home_page.png)
+
+### Restaurant Menu
+![Menu Page](screenshots/02_menu_page.png)
+
+### Food Recommendations
+![Food Recommendations](screenshots/03_food_recommendations.png)
+
+### Table Reservation
+![Reservation](screenshots/04_reservation.png)
+
+### Reservation Validation
+![Reservation Validation](screenshots/05_reservation_validation.png)
+
+### Complaint Handling
+![Complaint Handling](screenshots/06_complaint_handling.png)
 
 ## 🛠️ Technologies Used
 
@@ -76,6 +98,14 @@ restaurant_ai_agent/
 │   ├── reservations.csv
 │   └── complaints.csv
 │
+├── screenshots/
+│   ├── 01_home_page.png
+│   ├── 02_menu_page.png
+│   ├── 03_food_recommendations.png
+│   ├── 04_reservation.png
+│   ├── 05_reservation_validation.png
+│   └── 06_complaint_handling.png
+│
 ├── app.py
 ├── agent.py
 ├── config.py
@@ -95,7 +125,7 @@ restaurant_ai_agent/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Anushayhere18/restaurant_ai_agent.git
 ```
 
 ### 2. Navigate to the Project Folder
@@ -128,7 +158,7 @@ pip install -r requirements.txt
 
 Create a `.env` file using `.env.example` as a template.
 
-Add your own Google Gemini API key and configure the model name using the variable names provided in `.env.example`.
+Add your Google Gemini API key and configure the model name using the variable names provided in `.env.example`.
 
 **Important:** Never upload your actual `.env` file or API key to GitHub.
 
@@ -138,11 +168,11 @@ Add your own Google Gemini API key and configure the model name using the variab
 python -m streamlit run app.py
 ```
 
-The Streamlit application will open in your browser.
+The application will open in your browser.
 
 ## 🧪 Testing
 
-Run the following commands to test individual project components:
+Individual project components can be tested using the following commands:
 
 **Test Gemini Connection**
 
@@ -196,9 +226,9 @@ The project combines conversational AI, tool calling, data validation, and CSV-b
 
 **Project:** Saffron Courtyard – AI Restaurant Assistant
 
-**Language:** Python
-
 **Framework:** Pydantic AI
+
+**Programming Language:** Python
 
 **AI Model:** Google Gemini
 
